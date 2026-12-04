@@ -6,7 +6,7 @@ This file should be imported by eng/Versions.props
 <Project>
   <PropertyGroup>
     <!-- maestro-auth-test-maestro-test-vmr dependencies -->
-    <VmrBar55e955b1PackageVersion>2.1.0</VmrBar55e955b1PackageVersion>
+    <VmrBar55e955b1PackageVersion>2.1.1</VmrBar55e955b1PackageVersion>
     <VmrBaz55e955b1PackageVersion>3.1.0</VmrBaz55e955b1PackageVersion>
   </PropertyGroup>
   <!--Property group for alternate package version names-->
