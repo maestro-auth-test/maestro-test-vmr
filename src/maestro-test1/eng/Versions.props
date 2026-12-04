@@ -4,8 +4,8 @@
   </PropertyGroup>
   <!--Package versions-->
   <PropertyGroup>
-    <VmrFoo569cdd34PackageVersion>1.1.0</VmrFoo569cdd34PackageVersion>
-    <VmrBar569cdd34PackageVersion>2.1.0</VmrBar569cdd34PackageVersion>
+    <VmrFoo569cdd34PackageVersion>1.1.1</VmrFoo569cdd34PackageVersion>
+    <VmrBar569cdd34PackageVersion>2.1.1</VmrBar569cdd34PackageVersion>
     <VmrBaz569cdd34PackageVersion>3.1.0</VmrBaz569cdd34PackageVersion>
   </PropertyGroup>
 </Project>
