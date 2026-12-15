@@ -4,7 +4,15 @@ Do not edit it manually, as it will get overwritten by automation.
 This file should be imported by eng/Versions.props
 -->
 <Project>
-  <PropertyGroup />
+  <PropertyGroup>
+    <!-- maestro-auth-test-maestro-test-vmr dependencies -->
+    <VmrBar94bf8c03PackageVersion>2.1.0</VmrBar94bf8c03PackageVersion>
+    <VmrBaz94bf8c03PackageVersion>3.1.0</VmrBaz94bf8c03PackageVersion>
+  </PropertyGroup>
   <!--Property group for alternate package version names-->
-  <PropertyGroup />
+  <PropertyGroup>
+    <!-- maestro-auth-test-maestro-test-vmr dependencies -->
+    <VmrBar94bf8c03Version>$(VmrBar94bf8c03PackageVersion)</VmrBar94bf8c03Version>
+    <VmrBaz94bf8c03Version>$(VmrBaz94bf8c03PackageVersion)</VmrBaz94bf8c03Version>
+  </PropertyGroup>
 </Project>
