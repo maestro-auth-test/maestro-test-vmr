@@ -7,10 +7,10 @@
       "commitSha": "211de115e871f6a5c809ad7c1e33fe70328ff16a"
     },
     {
-      "barId": 345862,
+      "barId": 345863,
       "path": "maestro-test1",
       "remoteUri": "https://github.com/maestro-auth-test/maestro-test1",
-      "commitSha": "c1e3cd2902216a0e9293829ef88b634cb14a7720"
+      "commitSha": "f742174149dc5baee06a3c4f68027c537aedf201"
     },
     {
       "barId": -1,
