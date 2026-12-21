@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
-  <PropertyGroup></PropertyGroup>
+  <PropertyGroup>
+  </PropertyGroup>
+  <!--Package versions-->
+  <PropertyGroup>
+    <VmrFoo89e7a8efPackageVersion>1.1.0</VmrFoo89e7a8efPackageVersion>
+    <VmrBar89e7a8efPackageVersion>2.1.0</VmrBar89e7a8efPackageVersion>
+    <VmrBaz89e7a8efPackageVersion>3.1.0</VmrBaz89e7a8efPackageVersion>
+  </PropertyGroup>
 </Project>
